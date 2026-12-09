@@ -67,7 +67,7 @@ List summaries can omit detail fields. Optional typed getters return null for mi
 
 ## Schedule management tool scope
 
-Since 0.5.0, `ManagedToolConfig.schedule(...)` accepts `ScheduleToolConfig.builder().accessScope(...)`. The `schedule` selector enables the six Schedule management capabilities as a bundle; `drive` selects Drive capabilities. Scope does not enable tools by itself: include the intended selectors in `enabledTools(...)`.
+`ManagedToolConfig.schedule(...)` accepts `ScheduleToolConfig.builder().accessScope(...)`. The `schedule` selector enables the six Schedule management capabilities as a bundle; `drive` selects Drive capabilities. Scope does not enable tools by itself: include the intended selectors in `enabledTools(...)`.
 
 - `identity` is the server default: manage Schedules under the same Identity, including those from other Templates.
 - `template` restricts Session management tools to Schedules created by the current Template. Other Templates' Schedules are excluded from listings and access by ID returns `not_found`.

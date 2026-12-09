@@ -2,7 +2,7 @@
 
 开发中契约复核（2026-11-03）：补齐 Session budget（省略/null/对象）、config.model、审批 evaluation 和 Environment startup_script；修正顶层 evaluatedPermission 字符串与 Thread 终止后的续订行为。本轮没有新增 HTTP 操作；验证见 `DocumentationAlignmentTest`，真实环境结果单独记录。
 
-契约核对：2026-10-28，能力增量核对：2026-11-21，Schedule 工具范围核对：2026-12-03。当前 **0.5.0** 覆盖 **147 个 HTTP 操作及 Realtime WebSocket**：首版 123 项、Webhook 8 项、Forward Search / Dream / Pairing / Decision 15 项、0.4.0 新增 A2A Agent Card 1 项。同一包还提供 [107 个 Managed 操作](managed-api-coverage.md)。离线验证与真实环境验收分别记录，不能把操作覆盖数当作线上通过率。
+契约核对：2026-10-28，能力增量核对：2026-11-21，Schedule 工具范围核对：2026-12-03。当前 SDK 覆盖 **147 个 HTTP 操作及 Realtime WebSocket**：首版 123 项、Webhook 8 项、Forward Search / Dream / Pairing / Decision 15 项、0.4.0 新增 A2A Agent Card 1 项。同一包还提供 [107 个 Managed 操作](managed-api-coverage.md)。离线验证与真实环境验收分别记录，不能把操作覆盖数当作线上通过率。
 
 HTTP BaseURL 为 CN `https://api.qoder.com.cn/api/v1/forward` 或 Global `https://api.qoder.com/api/v1/forward`；表内路径均相对于 BaseURL。
 
@@ -16,7 +16,7 @@ HTTP BaseURL 为 CN `https://api.qoder.com.cn/api/v1/forward` 或 Global `https:
 
 开发中能力补齐（2026-11-21）：新增 `GET /templates/{template_id}/a2a/agent-card.json`，方法 `templates().retrieveAgentCard(...)`，同步/异步及 withResponse 均支持；其余变更补齐 Session 更新多智能体、创建自动标题、A2A 配置和 OSS 模型，不新增这些资源的 HTTP 路由。新增测试见 `CapabilityParityTest`；真实环境未在本轮执行。
 
-0.5.0 补齐 `managed_tool_config.schedule.access_scope` 的类型化请求/响应和省略/null 表达，不新增 HTTP 路由。Template 配置整体替换与 Identity/template 范围边界见 [Template 指南](templates.md#schedule-management-tool-scope)，契约测试见 `TemplatesTest`，独立 JAR 消费测试见 `TemplateConsumerTest`。
+开发中补齐 `managed_tool_config.schedule.access_scope` 的类型化请求/响应和省略/null 表达，不新增 HTTP 路由。Template 配置整体替换与 Identity/template 范围边界见 [Template 指南](templates.md#schedule-management-tool-scope)，契约测试见 `TemplatesTest`，独立 JAR 消费测试见 `TemplateConsumerTest`。
 
 ## 使用指南
 

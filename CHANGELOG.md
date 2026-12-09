@@ -2,8 +2,6 @@
 
 ## [Unreleased]
 
-## [0.5.0]
-
 ### Added
 
 - Add typed Forward `ManagedToolConfig.schedule` and `ScheduleToolConfig.accessScope` for Identity- or Template-scoped Schedule management tools. Preserve unknown fields and omitted/null schedule configuration; Template managed-capability updates remain whole-object replacements.
